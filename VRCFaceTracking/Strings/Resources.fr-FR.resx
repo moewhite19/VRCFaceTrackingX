@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
   <!-- 
     Microsoft ResX Schema 
@@ -185,6 +185,9 @@
   <data name="Shell_ModuleRegistry_Content" xml:space="preserve">
     <value>Registre des modules</value>
   </data>
+  <data name="Shell_ModuleConfig_Content" xml:space="preserve">
+    <value>Configuration des modules</value>
+  </data>
   <data name="About_Text" xml:space="preserve">
     <value>À propos</value>
   </data>
@@ -271,6 +274,9 @@
   </data>
   <data name="OSCStatus_Text" xml:space="preserve">
     <value>Status OSC</value>
+  </data>
+  <data name="NativeFaceTracking_Text" xml:space="preserve">
+    <value>Face Tracking Natif VRChat</value>
   </data>
   <data name="Parameters_Text" xml:space="preserve">
     <value>Paramètres</value>
@@ -396,31 +402,25 @@
     <value>Options de Tracking</value>
   </data>
   <data name="ModuleConfig_Description_Text" xml:space="preserve">
-    <value>Choisissez les types de suivi que chaque module installé peut initialiser.</value>
-  </data>
-  <data name="NativeFaceTracking_Text" xml:space="preserve">
-    <value>Suivi facial natif VRC</value>
+    <value>Choisis quel type de tracking chaque module controles et si il à le droit de s'Initialiser.</value>
   </data>
   <data name="ModuleConfig_Priority_Text" xml:space="preserve">
     <value>Priorité</value>
   </data>
-  <data name="ModuleConfig_PendingChanges_Text" xml:space="preserve">
-    <value>Recharger pour appliquer</value>
-  </data>
   <data name="ModuleConfig_Eye_Text" xml:space="preserve">
-    <value>Œil</value>
+    <value>Yeux</value>
   </data>
   <data name="ModuleConfig_Expression_Text" xml:space="preserve">
-    <value>Expression</value>
+    <value>Expressions</value>
   </data>
   <data name="ModuleConfig_Reload_Button" xml:space="preserve">
-    <value>Recharger les modules</value>
+    <value>Recharger le module</value>
+  </data>
+  <data name="ModuleConfig_PendingChanges_Text" xml:space="preserve">
+    <value>Rechargement requis</value>
   </data>
   <data name="ModuleConfig_PendingChanges_Tooltip" xml:space="preserve">
-    <value>Vous avez modifié les paramètres des modules. Les changements s&apos;appliquent après rechargement.</value>
-  </data>
-  <data name="Shell_ModuleConfig_Content" xml:space="preserve">
-    <value>Configuration des modules</value>
+    <value>Le changement des options se fera lorsque le module sera rechargé</value>
   </data>
   <data name="LanguageSettings_Header" xml:space="preserve">
     <value>Langue</value>
